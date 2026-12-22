@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **arishgithub/arishgithub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Open Source Contributions
+
+<!-- CONTRIBUTED_REPOS:START -->
+<!-- CONTRIBUTED_REPOS:END -->
+
+<sub>This table updates automatically via GitHub Actions.</sub>
