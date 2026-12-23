@@ -18,4 +18,3 @@ Here are some ideas to get you started:
 <!-- CONTRIBUTED_REPOS:START -->
 <!-- CONTRIBUTED_REPOS:END -->
 
-<sub>This table updates automatically via GitHub Actions.</sub>
